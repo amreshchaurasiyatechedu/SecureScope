@@ -1,0 +1,9 @@
+fastapi>=0.115.12
+uvicorn[standard]>=0.34.2
+sqlalchemy>=2.0.40
+alembic>=1.15.2
+pydantic[email]>=2.11.4
+PyJWT>=2.10.1
+httpx>=0.28.1
+dnspython>=2.7.0
+reportlab>=4.4.4
